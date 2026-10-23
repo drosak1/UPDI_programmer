@@ -1,5 +1,7 @@
 # jtag2updi
 
+![Zdjecie](view.jpg)
+
 2026 by drosak -> poprawione rejestry na ATMEGA328P & ATMEGA328PB
 
 Możesz programować ATmega4809 zasilany z 3,3 V, jeśli programator JTAG2UPDI również podaje sygnał UPDI o poziomie 3,3 V. Masa programatora i układu docelowego musi być wspólna.
